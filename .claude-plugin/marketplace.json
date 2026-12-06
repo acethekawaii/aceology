@@ -1,0 +1,20 @@
+{
+  "name": "aceology",
+  "owner": {
+    "name": "acethekawaii",
+    "url": "https://acethekawaii.com"
+  },
+  "description": "opinionated skills for ai coding agents, as an installable claude code plugin.",
+  "plugins": [
+    {
+      "name": "aceology",
+      "source": "./",
+      "description": "suspiciously specific, highly opinionated skills for ai coding agents, my opinions are now executable.",
+      "category": "engineering",
+      "keywords": [
+        "engineering",
+        "skills"
+      ]
+    }
+  ]
+}
