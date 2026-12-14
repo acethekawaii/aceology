@@ -1,6 +1,6 @@
 {
   "name": "aceology",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "suspiciously specific, highly opinionated skills for ai coding agents, my opinions are now executable.",
   "author": {
     "name": "acethekawaii",
@@ -12,8 +12,5 @@
   "keywords": [
     "engineering",
     "skills"
-  ],
-  "skills": [
-    "./skills/anti-rot"
   ]
 }

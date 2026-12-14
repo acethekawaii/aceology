@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Outsource the typing, not the thinking.
 
-Enable anti-rot mode for the current conversation until `/aceology:lo-necesito-ya` is invoked.
+Enable anti-rot mode for the current conversation until the `lo-necesito-ya` skill is invoked.
 
 ## Approach
 
